@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - IDS Transportation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --beige: #F6F2EA;
+      --dark: #111111;
+      --tiffany: #81D8D0;
+      --text-secondary: #666666;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--beige);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: rgba(246, 242, 234, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 2rem;
+      z-index: 100;
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .header-content {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .back-link {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--dark);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover {
+      color: var(--tiffany);
+    }
+
+    .logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--dark);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--tiffany);
+    }
+
+    /* Main Content */
+    main {
+      padding-top: 6rem;
+      padding-bottom: 4rem;
+      padding-left: 2rem;
+      padding-right: 2rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--dark);
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      margin-bottom: 0.5rem;
+    }
+
+    .last-updated {
+      color: var(--text-secondary);
+      margin-bottom: 3rem;
+      font-size: 0.9rem;
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: var(--dark);
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+      line-height: 1.7;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 1rem;
+    }
+
+    li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-secondary);
+    }
+
+    li::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background: var(--tiffany);
+      margin-top: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 1.5rem;
+      border-left: 4px solid var(--tiffany);
+      margin-top: 1rem;
+    }
+
+    .contact-box p {
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-box p:first-child {
+      color: var(--dark);
+      font-weight: 500;
+    }
+
+    strong {
+      color: var(--dark);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark);
+      padding: 2rem;
+    }
+
+    .footer-content {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }
+
+    footer p {
+      color: rgba(246, 242, 234, 0.4);
+      font-size: 0.875rem;
+      margin: 0;
+    }
+
+    footer a {
+      color: rgba(246, 242, 234, 0.6);
+      text-decoration: none;
+      font-size: 0.875rem;
+      transition: color 0.2s;
+    }
+
+    footer a:hover {
+      color: var(--tiffany);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+      }
+
+      main {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-content">
+      <a href="/" class="back-link">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+        Back to Home
+      </a>
+      <a href="/" class="logo">IDS <span>TRANSPORTATION</span></a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">IDS Transportation SMS Messaging Program</p>
+      <p class="last-updated">Effective Date: July 1, 2025 | Last Updated: March 22, 2026</p>
+
+      <section>
+        <h2>1. Introduction</h2>
+        <p>IDS Transportation ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy describes how we collect, use, and protect your personal information when you enroll in and use our SMS messaging program.</p>
+        <p>By opting into our SMS messaging service, you consent to the terms outlined in this Privacy Policy.</p>
+      </section>
+
+      <section>
+        <h2>2. Information We Collect</h2>
+        <p>When you subscribe to our SMS service, we may collect:</p>
+        <ul>
+          <li>Your mobile phone number</li>
+          <li>Your consent to receive SMS messages</li>
+          <li>Your interactions with messages, such as opt-ins, replies, and opt-outs</li>
+          <li>Any additional details you voluntarily provide</li>
+        </ul>
+        <p><strong>We do not sell, rent, or share your personal information with third-party marketers.</strong></p>
+      </section>
+
+      <section>
+        <h2>3. How We Use Your Information</h2>
+        <p>We use the information we collect to:</p>
+        <ul>
+          <li>Send operational, promotional, and informational text messages</li>
+          <li>Assist with support requests, including HELP and INFO replies</li>
+          <li>Comply with applicable laws and industry standards</li>
+          <li>Prevent fraud, spam, or misuse of the service</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Opt-In and Opt-Out Procedures</h2>
+        <p><strong>Opt-In:</strong> You may subscribe by:</p>
+        <ul>
+          <li>Texting START or YES to the IDS Transportation SMS number</li>
+          <li>Signing up on our website or through another approved enrollment method</li>
+        </ul>
+        <p><strong>Opt-Out:</strong> You may opt out at any time by replying with any of the following keywords to any message you receive:</p>
+        <ul>
+          <li>STOP, CANCEL, END, QUIT, UNSUBSCRIBE, or STOPALL</li>
+        </ul>
+        <p><strong>Customer Support:</strong> For assistance, reply with HELP or INFO, or contact IDS Transportation using the support details listed below.</p>
+      </section>
+
+      <section>
+        <h2>5. Message Frequency & Fees</h2>
+        <p>Message frequency may vary based on your subscription preferences and the nature of your relationship with IDS Transportation.</p>
+        <p>Standard message and data rates may apply, depending on your mobile carrier. For specific rate details, please consult your mobile service provider.</p>
+      </section>
+
+      <section>
+        <h2>6. Data Security</h2>
+        <p>We take industry-standard precautions to secure your information. While we work to protect your data, mobile networks are not completely secure, and you accept this risk when using our service.</p>
+      </section>
+
+      <section>
+        <h2>7. Third-Party Sharing</h2>
+        <p>We do not sell or distribute your phone number to marketers. We may share limited data with:</p>
+        <ul>
+          <li>Message delivery service providers</li>
+          <li>Legal authorities, when required</li>
+          <li>Mobile carriers for compliance</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy as needed. Any changes will be posted on our website or otherwise made available through our normal communication channels.</p>
+      </section>
+
+      <section>
+        <h2>9. Contact Information</h2>
+        <p>For questions or support, contact IDS Transportation:</p>
+        <div class="contact-box">
+          <p>IDS Transportation Inc.</p>
+          <p>147 Enclave Circle Unit B</p>
+          <p>Bolingbrook, IL 60440</p>
+          <p style="margin-top: 0.5rem;">Phone: 312 485 2140</p>
+          <p>Email: safety@idstrans.com</p>
+        </div>
+        <p style="margin-top: 1.5rem;">By subscribing to our SMS messaging service, you confirm that you have read, understood, and agreed to this Privacy Policy.</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 IDS Transportation. All rights reserved.</p>
+      <a href="/">Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>
